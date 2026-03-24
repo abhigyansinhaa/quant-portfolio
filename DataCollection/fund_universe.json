@@ -1,0 +1,93 @@
+{
+  "funds": [
+    {
+      "scheme_code": 119598,
+      "name": "SBI Blue Chip Fund - Direct Plan - Growth",
+      "category": "equity",
+      "sub_category": "large_cap",
+      "risk_level": "moderately_high"
+    },
+    {
+      "scheme_code": 100471,
+      "name": "HDFC Top 100 Fund - Direct Plan - Growth",
+      "category": "equity",
+      "sub_category": "large_cap",
+      "risk_level": "moderately_high"
+    },
+    {
+      "scheme_code": 120505,
+      "name": "Axis Midcap Fund - Direct Plan - Growth",
+      "category": "equity",
+      "sub_category": "mid_cap",
+      "risk_level": "high"
+    },
+    {
+      "scheme_code": 118778,
+      "name": "Nippon India Small Cap Fund - Direct Plan - Growth",
+      "category": "equity",
+      "sub_category": "small_cap",
+      "risk_level": "very_high"
+    },
+    {
+      "scheme_code": 122639,
+      "name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "category": "equity",
+      "sub_category": "flexi_cap",
+      "risk_level": "moderately_high"
+    },
+    {
+      "scheme_code": 119062,
+      "name": "HDFC Liquid Fund - Direct Plan - Growth",
+      "category": "debt",
+      "sub_category": "liquid",
+      "risk_level": "low"
+    },
+    {
+      "scheme_code": 119237,
+      "name": "ICICI Prudential Liquid Fund - Direct Plan - Growth",
+      "category": "debt",
+      "sub_category": "liquid",
+      "risk_level": "low"
+    },
+    {
+      "scheme_code": 119551,
+      "name": "SBI Magnum Medium Duration Fund - Direct Growth",
+      "category": "debt",
+      "sub_category": "medium_duration",
+      "risk_level": "moderate"
+    },
+    {
+      "scheme_code": 120827,
+      "name": "ICICI Prudential Corporate Bond Fund - Direct Plan - Growth",
+      "category": "debt",
+      "sub_category": "corporate_bond",
+      "risk_level": "moderate"
+    },
+    {
+      "scheme_code": 120716,
+      "name": "SBI Gold Fund - Direct Plan - Growth",
+      "category": "gold",
+      "sub_category": "gold",
+      "risk_level": "moderately_high"
+    },
+    {
+      "scheme_code": 120843,
+      "name": "Motilal Oswal Nasdaq 100 ETF",
+      "category": "international",
+      "sub_category": "international_equity",
+      "risk_level": "very_high"
+    }
+  ],
+  "risk_free_rate": 0.065,
+  "category_mapping": {
+    "equity": ["large_cap", "mid_cap", "small_cap", "flexi_cap"],
+    "debt": ["liquid", "short_duration", "medium_duration", "corporate_bond"],
+    "gold": ["gold"],
+    "international": ["international_equity"]
+  },
+  "metadata": {
+    "description": "Indian Mutual Fund Universe for Portfolio Optimization",
+    "data_source": "MFAPI.in",
+    "last_updated": "2026-01-15"
+  }
+}

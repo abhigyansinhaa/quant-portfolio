@@ -1,0 +1,10 @@
+import pandas as pd
+df = pd.read_csv("nifty50_monthly.csv")
+#print(df.tail())
+#print(df.describe())
+print(df.isnull().sum())
+print(df.columns)
+df.rename(columns={"Price":"Date","Adj Close":"Adj_close"},inplace=True)
+df.drop(index=0, inplace=True)  # Drop the second row (Ticker row)
+df.dropna(inplace=True)
+df.to_csv("nifty50_monthly_cleaned.csv", index=False)            
